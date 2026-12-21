@@ -52,8 +52,6 @@ Abaixo estão os principais impactos dessa seleção na eficácia do modelo:
 
 * A identificação correta da natureza do atributo — seja ele **nominal** (discreto/categórico) ou **contínuo** (numérico) — permite ao algoritmo aplicar as operações matemáticas e estatísticas adequadas. Isso garante que os padrões sejam capturados corretamente, seja em problemas de classificação ou de regressão.
 
----
-
 Em resumo, se a seleção de atributos for inadequada ou a dimensionalidade for excessiva, o modelo apresentará **baixa eficiência computacional** e **falhará em reconhecer padrões com precisão**.
 
 **Fonte:** PDFs do Gran Concursos - Material sobre atributos e dimensionalidade em Machine Learning.
