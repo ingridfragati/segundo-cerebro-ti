@@ -59,13 +59,13 @@ Em resumo, se a seleção de atributos for inadequada ou a dimensionalidade for 
 **Fonte:** PDFs do Gran Concursos - Material sobre atributos e dimensionalidade em Machine Learning.
 
 ## Materiais Gerados no Estúdio do NotebookLM
-- [x] **Mapa mental** (PNG) — gerado automaticamente pelo NotebookLM a partir das fontes
+- [x] **Mapa mental** — gerado automaticamente pelo NotebookLM a partir das fontes
       
 ![Mapa mental](MapaMental.png)
-- [x] **Slides** (PDF) — resumo estruturado por tópicos para estudo
+- [x] **Slides** — resumo estruturado por tópicos para estudo
       
 ![Slides](Slides.png)
-- [x] **Resumo em áudio** (podcast) — revisão do tema fora da tela
+- [x] **Resumo em áudio** — revisão do tema fora da tela
       
 ![Podcast](Podcast.png)
 - [x] **Quiz** — perguntas e respostas para testar o aprendizado
@@ -82,8 +82,8 @@ https://notebook.google.com/notebook/369273d2-7167-43e3-bb83-644119ab8189
 
 ## Evidências (prints e arquivos)
 - Prints do chat mostrando respostas com citações de fontes
-- Mapa mental em PNG — [caminho do arquivo no repositório]
-- Slides em PDF — [caminho do arquivo no repositório]
+- Infográfico — [caminho do arquivo no repositório]
+- Slides — [caminho do arquivo no repositório]
 - Resumo em áudio — [link/descrição do arquivo]
 - prints do quiz com acertos e fontes
 
