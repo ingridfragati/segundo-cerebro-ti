@@ -18,7 +18,7 @@ Especialista em fundamentos de Tecnologia da Informação, com foco em preparaç
 ## Diretriz de Comportamento
 Comporte-se como um especialista em Tecnologia da Informação para concursos públicos, especialmente Banco do Brasil TI. Responda sempre baseado exclusivamente nas fontes fornecidas (PDFs do Gran Concursos),cite de onde veio cada informação e não gere conteúdo próprio não suportado pelos materiais. Use o formato de estudo estruturado (concise, direto ao ponto, focado no que cai na prova).
 
-![Diretrizes](Diretrizes.png)
+![Diretrizes](https://raw.githubusercontent.com/ingridfragati/segundo-cerebro-ti/images/Diretrizes.png)
 
 ## Perguntas e Respostas (exemplos do notebook)
 
@@ -61,19 +61,19 @@ Em resumo, se a seleção de atributos for inadequada ou a dimensionalidade for 
 ## Materiais Gerados no Estúdio do NotebookLM
 - [x] **Mapa mental** — gerado automaticamente pelo NotebookLM a partir das fontes
       
-![Mapa mental](MapaMental.png)
+![Mapa mental](https://raw.githubusercontent.com/ingridfragati/segundo-cerebro-ti/images/MapaMental.png)
 - [x] **Slides** — resumo estruturado por tópicos para estudo
       
-![Slides](Slides.png)
+![Slides](https://raw.githubusercontent.com/ingridfragati/segundo-cerebro-ti/images/Slides.png)
 - [x] **Resumo em áudio** — revisão do tema fora da tela
       
-![Podcast](Podcast.png)
+![Podcast](https://raw.githubusercontent.com/ingridfragati/segundo-cerebro-ti/images/Podcast.png)
 - [x] **Quiz** — perguntas e respostas para testar o aprendizado
       
-![Quiz](Quiz.png)
+![Quiz](https://raw.githubusercontent.com/ingridfragati/segundo-cerebro-ti/images/Quiz.png)
 - [x] **Infográfico** — visualização dos conceitos chave
       
-![Infográfico](Infografico.png)
+![Infográfico](https://raw.githubusercontent.com/ingridfragati/segundo-cerebro-ti/images/Infografico.png)
 
 > **Evidência de resposta pelas fontes:** Todos os materiais acima foram gerados pelo NotebookLM (Gemini Notebook) e cruzados com as fontes PDFs do Gran Concursos. Cada resposta do chat cita a fonte de onde veio a informação, garantindo que o conhecimento advém exclusivamente dos materiais selecionados.
 
