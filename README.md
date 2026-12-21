@@ -81,11 +81,11 @@ Em resumo, se a seleção de atributos for inadequada ou a dimensionalidade for 
 https://notebook.google.com/notebook/369273d2-7167-43e3-bb83-644119ab8189
 
 ## Evidências (prints e arquivos)
-- Prints do chat mostrando respostas com citações de fontes
-- Infográfico — [caminho do arquivo no repositório]
+- Prints do chat mostrando respostas com citações de fontes [Chat.png]
+- Infográfico — [Infografico.png]
 - Slides — [caminho do arquivo no repositório]
 - Resumo em áudio — [link/descrição do arquivo]
-- prints do quiz com acertos e fontes
+- prints do quiz com acertos e fontes [Quiz.png]
 
 ---
 
