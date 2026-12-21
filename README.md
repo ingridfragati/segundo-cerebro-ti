@@ -83,8 +83,8 @@ https://notebook.google.com/notebook/369273d2-7167-43e3-bb83-644119ab8189
 ## Evidências (prints e arquivos)
 - Prints do chat mostrando respostas com citações de fontes [Chat.png]
 - Infográfico — [Infografico.png]
-- Slides — [caminho do arquivo no repositório]
-- Resumo em áudio — [link/descrição do arquivo]
+- Slides — [[caminho do arquivo no repositório](https://github.com/ingridfragati/segundo-cerebro-ti/blob/6069c520cd2d141596bae2f623c4492534123824/Engenharia_de_Machine_Learning.pdf)]
+- Resumo em áudio — [[link/descrição do arquivo](https://github.com/ingridfragati/segundo-cerebro-ti/blob/6069c520cd2d141596bae2f623c4492534123824/Sintaxe_e_l%C3%B3gica_de_objetos_Java.m4a)]
 - prints do quiz com acertos e fontes [Quiz.png]
 
 ---
