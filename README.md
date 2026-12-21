@@ -4,7 +4,7 @@
 Especialista em fundamentos de Tecnologia da Informação, com foco em preparação para concurso Banco do Brasil TI e conhecimento técnico aprofundado, baseado em fontes confiáveis de estudo.
 
 ## Fontes
-- **PDFs do Gran Concursos - Banco do Brasil TI** (pasta `D:\Estudos\Gran\BANCO DO BRASIL`)
+- **PDFs do Gran Concursos - Banco do Brasil TI**
   - Fundamentos de TI: hardware, software, redes, sistemas operacionais
   - Sistemas Operacionais: Windows, Linux, comandos básicos
   - Redes de Computadores: topologias, protocolos (TCP/IP, HTTP), dispositivos
